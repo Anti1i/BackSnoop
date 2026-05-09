@@ -1,0 +1,6 @@
+﻿DEFAULT_FPS = 59.84
+TOP_K_DEFAULT = [1, 5, 10, 20, 50, 100, 200, 500]
+P_GAMMA = 8.0
+P_DW = 1.0
+P_ETA = 1.2
+P_CT = 0.9
